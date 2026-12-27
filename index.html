@@ -48,7 +48,7 @@ nav button{width:66px;height:56px;padding:0;display:grid;justify-items:center;al
 /* 찜·능력·때와 날씨 */
 #wish{position:relative;margin:0 16px;max-width:210px;height:20px;padding:0 8px 2px;font-size:11px;line-height:18px;color:#dfe8e8;background:rgba(29,43,53,.72);display:block;text-align:left;white-space:nowrap;overflow:hidden}#wish i{position:absolute;left:0;bottom:0;height:2px;background:var(--gold)}#wish.full{color:#ffd98a}
 #sky{position:absolute;right:16px;top:158px;width:120px;text-align:center;font-size:11px;line-height:1.5;color:#fff;background:rgba(29,43,53,.72)}
-#ab,#ab2{position:absolute;right:146px;bottom:22px;width:52px;height:52px;padding:0 2px 3px;font-size:13px;line-height:1.2;word-break:keep-all;background:var(--sea);color:#fff;box-shadow:var(--px),inset 0 2px 0 #5d939b,inset 0 -3px 0 #2a545c}#ab2{right:204px}#hud.abil #lampn{right:88px;bottom:76px;width:52px;min-width:0;height:20px;padding:0;font-size:11px}
+#ab,#ab2{position:absolute;right:166px;bottom:22px;width:52px;height:52px;padding:0 2px 3px;font-size:13px;line-height:1.2;word-break:keep-all;background:var(--sea);color:#fff;box-shadow:var(--px),inset 0 2px 0 #5d939b,inset 0 -3px 0 #2a545c}#ab2{right:222px}
 #ab.cd,#ab2.cd{background:var(--deep2);color:#a9babd;box-shadow:var(--px)}
 #hud.open #wish,#hud.open #ab,#hud.open #ab2,#hud.open #sky{visibility:hidden}
 #lost{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;padding:20px;background:rgba(22,33,42,.92);color:#fff;text-align:center;z-index:9}#lost p{margin:0;max-width:26em}
@@ -99,8 +99,8 @@ input{width:100%;height:44px;font:16px Pix,sans-serif;border:2px solid var(--edg
 #pad button{position:absolute;width:52px;height:52px;padding:0;display:grid;place-items:center;touch-action:none;background:rgba(29,43,53,.82);color:#fff;box-shadow:var(--px)}#pad svg{width:26px;height:26px}#pad button:active{transform:translateY(2px);background:var(--sea)}#pad button.on{background:var(--sea)}
 #hud #hit{right:22px;bottom:22px;width:58px;height:52px;background:var(--sun);color:#3a1f08;box-shadow:var(--px),inset 0 2px 0 #ffcb8a,inset 0 -4px 0 #c97a2c}#hit svg{width:30px!important;height:30px!important}
 #pad #dash,#pad #jump{width:46px;height:46px}
-#jump{right:22px;bottom:96px}#dash{right:76px;bottom:96px}#lamp{right:88px;bottom:22px}#lamp::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--k,0%);background:rgba(10,18,24,.62)}
-#hud #lampn{right:158px;bottom:22px;width:auto;min-width:46px;height:30px;padding:0 8px;font-size:12px}#hud #lampn[hidden],#pad[hidden]{display:none}
+#jump{right:22px;bottom:96px}#dash{right:76px;bottom:96px}#lamp{right:110px;bottom:22px}#lamp::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--k,0%);background:rgba(10,18,24,.62)}
+#hud #lampn{right:84px;bottom:22px;width:22px;min-width:0;height:52px;padding:0;font-size:12px;line-height:1.3;writing-mode:vertical-rl;text-orientation:upright}#hud #lampn[hidden],#pad[hidden]{display:none}
 #hud.near #hit,#hud.near #lamp,#hud.near #lampn{display:none}
 #hud:not(.in):not(.home) #ride{right:130px;bottom:98px;height:38px;padding:0 12px 3px;font-size:14px}
 #hud.calm #ride{bottom:98px}
@@ -112,7 +112,6 @@ input{width:100%;height:44px;font:16px Pix,sans-serif;border:2px solid var(--edg
 .pks{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0!important;font-size:12px}.pks span{padding:1px 7px;background:var(--soft);color:var(--dim)}.pks .on{background:var(--sea);color:#fff}
 .duo{display:grid;gap:6px}.duo .btn{min-height:34px}.tin i{display:inline-block;width:10px;height:10px;margin-right:3px;opacity:.18}.tin .on{opacity:1}.chap{margin:12px 2px;padding:12px;background:var(--deep);color:#fff;display:grid;gap:2px}.chap small{color:var(--gold)}.chap strong{font-size:19px}
 .ord>strong{margin-right:6px}.ord>strong+small{display:block;color:var(--dim)}
-.slim #hud #lampn{min-width:42px;padding:0 5px}
 
 /* 재화 그림·안내 */
 .ic{display:inline-block;vertical-align:-2px;margin-right:3px}.btn small .ic,.purse .ic{margin-right:0}.body img.ci{display:inline-block;width:18px;height:18px;margin:0 1px 0 0;vertical-align:-4px;background:none;box-shadow:none}.big .ic{width:18px;height:18px}#toast .ic{width:13px;height:13px}
